@@ -3,9 +3,7 @@
 Kayak, snowboard ve kask kiralama ücretini hesaplayan, gün sonu cirosunu gösteren PHP uygulaması.
 
 ## Çalıştırma
-    php -S localhost:8000
-Tarayıcıda `http://localhost:8000`, testler için `http://localhost:8000/testler.php`.
-XAMPP kullanıyorsanız klasörü `htdocs` içine koyun.
+   http://localhost/kayak-kiralama/
 
 ## Kullanım
 Ekipman (1 kayak, 2 snowboard, 3 kask) + süre (s, g, h) + adet + çocuksa c.
