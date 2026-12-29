@@ -5,6 +5,14 @@ Kayak, snowboard ve kask kiralama ücretini hesaplayan, gün sonu cirosunu göst
 ## Çalıştırma
    http://localhost/kayak-kiralama/
 
+   .örnek
+   1. Depoyu indirin (Code > Download ZIP) ve zip'i açın.
+2. Klasörün adını `kayak-kiralama` yapıp `C:\xampp\htdocs\` içine koyun.
+3. XAMPP'te Apache'yi başlatın.
+4. Tarayıcıda `http://localhost/kayak-kiralama/` adresini açın.
+
+Testler: `http://localhost/kayak-kiralama/testler.php`
+
 ## Kullanım
 Ekipman (1 kayak, 2 snowboard, 3 kask) + süre (s, g, h) + adet + çocuksa c.
 Örnek: `1s3` = kayak 3 saat, `2g2c` = çocuk snowboard 2 gün.
