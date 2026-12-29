@@ -1,0 +1,106 @@
+/* Müşterinin gördüğü sayfalar. Ortak parçalar stil.css'te. */
+html { scroll-behavior: smooth; }
+body { background: #f3f8fb; }
+.s-site main { width: 100%; padding: 0; }
+section[id] { scroll-margin-top: 1rem; }
+h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
+.bolum { width: min(1180px, 100% - 2.5rem); margin-inline: auto; padding-block: clamp(4rem, 9vw, 7.5rem); }
+.dugme, nav a.dolu { background: var(--vurgu); color: #fff; }
+.dugme { display: inline-flex; align-items: center; min-height: 60px; padding: 0 1.75rem; border-radius: 14px; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+.dugme:hover, nav a.dolu:hover { background: #b83812; }
+
+/* Giriş: yazı, fotoğraftaki boş kar alanının üstünde */
+.s-site .ust { position: absolute; inset: 0 0 auto; z-index: 2; color: #fff; }
+.s-site .ust nav a:not(.dolu):hover { background: rgba(255, 255, 255, .18); }
+.giris { position: relative; min-height: min(100svh, 1000px); display: flex; align-items: flex-end; overflow: hidden; background: #cfe0ec; }
+.giris > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 30%; }
+.giris::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(243, 248, 251, .82) 55%, #f3f8fb); }
+.giris-yazi { position: relative; z-index: 1; width: min(1180px, 100% - 2.5rem); margin-inline: auto; padding-bottom: clamp(1.5rem, 4vw, 3rem); display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.5rem 3rem; align-items: end; }
+.giris h1 { font-size: clamp(2.7rem, 7.2vw, 6rem); line-height: .96; letter-spacing: -.05em; font-weight: 800; margin: 0; text-wrap: balance; }
+.giris p { font-size: 1.2rem; }
+.eylem { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; margin-top: 1.25rem; font-weight: 600; }
+
+/* Fiyatlar */
+.fiyatlar { width: 100%; border-collapse: collapse; margin-top: 2.5rem; font-variant-numeric: tabular-nums; }
+.fiyatlar thead th { text-align: right; padding-bottom: .75rem; color: var(--soluk); font-weight: 600; }
+.fiyatlar tbody tr { border-top: 2px solid var(--murekkep); }
+.fiyatlar tbody th { text-align: left; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: -.02em; padding-block: 1.6rem; }
+.fiyatlar tbody td { text-align: right; font-size: clamp(1.3rem, 2.6vw, 2rem); font-weight: 600; white-space: nowrap; }
+.kurallar { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; margin-top: 1rem; padding-top: 1.75rem; border-top: 2px solid var(--murekkep); }
+.kurallar b, .ulasim p b { display: block; font-size: 1.2rem; }
+
+/* Rezervasyon */
+.rezervasyon { background: radial-gradient(60vmax 45vmax at 95% 0, #a9d3ee, transparent 70%), #dbe9f2; }
+.aciklama { margin: 1rem 0 2.5rem; font-size: 1.2rem; max-width: 38rem; }
+
+/* Fotoğraflı bölümler */
+.adimlar, .ulasim { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.adimlar img, .ulasim img { width: 100%; height: 100%; min-height: 560px; object-fit: cover; }
+.adimlar { background: var(--murekkep); color: #fff; }
+.adimlar > div, .ulasim > div { max-width: 640px; padding: clamp(3rem, 6vw, 6rem) clamp(1.25rem, 5vw, 5rem); align-self: center; }
+.adimlar ol { margin-top: 2rem; padding-left: 1.6rem; display: grid; gap: 1.4rem; font-size: 1.15rem; color: #c4d9e6; }
+.adimlar li { padding-left: .5rem; }
+.adimlar li::marker { font-weight: 800; color: #ff8a63; }
+.adimlar li b { display: block; color: #fff; font-size: 1.3rem; }
+.ulasim { background: #fff; }
+.ulasim img { order: 2; object-position: 60% 80%; }
+.ulasim > div { margin-left: auto; }
+.ulasim p { margin: 1.5rem 0; }
+
+/* Sorular */
+.sorular { display: grid; grid-template-columns: 1fr 1.7fr; gap: 2rem 4rem; }
+details { border-top: 2px solid var(--cizgi); }
+details:last-child { border-bottom: 2px solid var(--cizgi); }
+summary { padding-block: 1.2rem; font-size: 1.25rem; font-weight: 700; letter-spacing: -.01em; cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-weight: 400; font-size: 1.6rem; line-height: 1; color: var(--vurgu); }
+details[open] summary::after { content: "−"; }
+details p { padding-bottom: 1.5rem; max-width: 40rem; }
+
+/* Onay sayfası */
+.s-kod .ust { color: var(--murekkep); }
+.onay { width: min(640px, 100% - 2.5rem); margin-inline: auto; padding-block: 3rem 6rem; font-size: 1.15rem; }
+.buyuk-kod { margin-block: .5rem 1.5rem; font-size: clamp(5rem, 20vw, 9rem); line-height: 1; font-weight: 800; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+.onay dl { margin-bottom: 1.5rem; border-bottom: 2px solid var(--cizgi); }
+.onay dl div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .9rem; border-top: 2px solid var(--cizgi); }
+.onay dd { font-weight: 700; text-align: right; }
+
+.alt { background: var(--murekkep); color: #d5e4ee; }
+.alt > div { width: min(1180px, 100% - 2.5rem); margin-inline: auto; padding-block: 3rem; display: grid; gap: 1.5rem; }
+.alt .marka { color: #fff; }
+.alt nav { flex-wrap: wrap; margin-left: -1.1rem; }
+.alt nav a:hover { background: rgba(255, 255, 255, .12); }
+.alt small { font-size: .9rem; color: #a9c1d0; max-width: 46rem; }
+
+@media (max-width: 900px) {
+  .giris-yazi, .sorular, .adimlar, .ulasim { grid-template-columns: minmax(0, 1fr); }
+  .adimlar img, .ulasim img { min-height: 0; height: auto; aspect-ratio: 3 / 2; }
+  .ulasim img { order: 0; }
+  .ulasim > div { margin-left: 0; }
+}
+@media (max-width: 600px) {
+  .bolum, .giris-yazi, .alt > div { width: calc(100% - 2rem); }
+  .adimlar > div, .ulasim > div { padding-inline: 1rem; }
+  .ust nav a:not(.dolu) { display: none; }
+  .ust { flex-wrap: nowrap; }
+  .ust .marka { font-size: 1rem; line-height: 1.15; }
+  .ust nav a { white-space: nowrap; }
+  .giris > img { height: 66%; object-position: 66% 50%; }
+  .giris::after { inset: 38% 0 0; background: linear-gradient(transparent, #f3f8fb 45%); }
+  .fiyatlar thead { display: none; }
+  .fiyatlar tbody tr { display: grid; grid-template-columns: repeat(3, 1fr); padding-block: 1.1rem; }
+  .fiyatlar tbody th { grid-column: 1 / -1; padding: 0 0 .5rem; }
+  .fiyatlar tbody td { text-align: left; font-size: 1.15rem; }
+  .fiyatlar tbody td::before { content: attr(data-birim); display: block; font-size: .9rem; font-weight: 400; color: var(--soluk); }
+  .kurallar { grid-template-columns: 1fr; }
+}
+/* Mobilde müşteri formunun kartı ekranı kapatmasın */
+@media (max-width: 900px) { .rezervasyon .fis { position: static; padding: 1.25rem; } }
+/* Çok geniş ekran: menü ve başlık kenarlara açılır, kayakçının üstüne binmez */
+@media (min-width: 1600px) {
+  .s-site .ust, .giris-yazi { width: calc(100% - 8rem); }
+  .giris { min-height: min(100svh, 1300px); }
+  .giris h1 { font-size: 8rem; }
+  .giris-yazi { grid-template-columns: 1fr 28rem; }
+  .giris p { font-size: 1.35rem; }
+}
