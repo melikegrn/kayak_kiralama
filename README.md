@@ -61,4 +61,4 @@ Personel ekranında şifre yok. Gerçek bir dükkânda eklenmesi gerekir.
 
 ## Notlar
 
-Fotoğraflar: Maarten Duineveld, Kipras Štreimikis ve Hendrik Morkel ([Unsplash](https://unsplash.com)).
+Kod, yapay zekâ (Claude) yardımıyla yazıldı. Fotoğraflar: Maarten Duineveld, Kipras Štreimikis ve Hendrik Morkel ([Unsplash](https://unsplash.com)).
